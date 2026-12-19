@@ -1,4 +1,4 @@
 def divide(numerator, denominator):
     if denominator == 0:
-        return 0
+        raise ZeroDivisionError("Cannot divide by zero")
     return numerator / denominator
